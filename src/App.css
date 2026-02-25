@@ -1,0 +1,9 @@
+/* Minimal app styles — most styling is inline in App.tsx */
+
+button:hover {
+  transform: scale(1.04);
+}
+
+button:active {
+  transform: scale(0.97);
+}
